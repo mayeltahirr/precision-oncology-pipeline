@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: precision_oncology
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: changeme
+    ports:
+      - "5433:5432"
+    volumes:
+      # Runs automatically on first container start, creating every
+      # table, constraint, and trigger from sql/schema.sql.
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - pg_data:/var/lib/postgresql/data
+
+volumes:
+  pg_data:

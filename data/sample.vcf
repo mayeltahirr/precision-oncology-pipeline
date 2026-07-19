@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##source=synthetic-demo-data
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele Frequency">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Read Depth">
+##INFO=<ID=ANN,Number=.,Type=String,Description="Functional annotations: 'Allele | Annotation | Annotation_Impact | Gene_Name | Gene_ID | Feature_Type | Feature_ID | Transcript_BioType | Rank | HGVS.c | HGVS.p | cDNA.pos/cDNA.length | CDS.pos/CDS.length | AA.pos/AA.length | Distance | ERRORS/WARNINGS/INFO'">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chr7	55191822	.	T	G	850.2	PASS	AF=0.42;DP=310;ANN=G|missense_variant|MODERATE|EGFR|ENSG00000146648|transcript|ENST00000275493|protein_coding|21/28|c.2573T>G|p.Leu858Arg|2646/5616|2573/3633|858/1210||
+chr7	140753336	.	A	T	910.5	PASS	AF=0.38;DP=402;ANN=T|missense_variant|MODERATE|BRAF|ENSG00000157764|transcript|ENST00000646891|protein_coding|15/18|c.1799T>A|p.Val600Glu|1799/2911|1799/2301|600/766||
+chr12	25245350	.	C	T	120.0	PASS	AF=0.03;DP=88;ANN=T|missense_variant|LOW|KRAS|ENSG00000133703|transcript|ENST00000256078|protein_coding|2/6|c.34G>A|p.Gly12Ser|188/5765|34/567|12/188||
+chr17	7674220	.	G	A	0.0	q10	DP=15
